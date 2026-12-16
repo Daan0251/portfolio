@@ -1,0 +1,11 @@
+title: Portfolio Daan Schmidt
+exclude:
+  - README.md
+  - 00-wie-ben-ik.md
+  - 01-leerdoelen.md
+  - 02-leeruitkomsten.md
+  - 03-ce-skills.md
+  - 04-terugblik.md
+  - 05-conclusie.md
+  - 06-feedbacklogboek.md
+  - 07-bijlagen.md

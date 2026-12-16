@@ -1,0 +1,143 @@
+### 1.1 CE-skilldoel
+{: #ce-skilldoel}
+
+#### Welk doel kies je en waarom?
+
+Ik wil dit blok leren om AI-tools gericht te gebruiken om mijn ideeën voor sportorganisaties te verbeteren, zodat ik bij minimaal 3 ideeën kan laten zien wat AI toevoegde en wat mijn eigen inbreng was.
+
+#### Waar sta je nu?
+
+Mijn doel is gelinkt aan creativiteit, met de nadruk op experimenteren met AI-tools. AI wordt in marketing steeds vaker gebruikt, dus ik wil weten hoe ik het slim inzet. Ik wil AI gebruiken om mijn ideeën beter te maken, niet om het denkwerk over te laten aan een tool. Als ik later werk waar sport en marketing samenkomen, moet ik kunnen uitleggen wat mijn eigen inbreng is en wat AI heeft bijgedragen. Ook merk ik dat ik op dit moment AI vaak op dezelfde manieren gebruik. Ik wil graag nieuwe manieren leren van het gebruiken van AI.
+
+#### Wat wil je straks anders doen of beter kunnen?
+
+Op dit moment gebruik ik AI vooral om snel een antwoord te krijgen. Ik stel vaak een korte, algemene vraag en gebruik de uitkomst zonder er veel over na te denken. Ik weet nog niet goed hoe ik AI-ideeën beoordeel en hoe ik zelf het verschil maak. Ook heb ik nog nooit bijgehouden wat AI toevoegt aan mijn eigen ideeën.
+
+#### Welke kennis, theorie of methode gebruik je?
+
+Ik bedenk mijn ideeën eerst zelf met de “How Might We”-methode. Voor het schrijven van goede prompts gebruik ik de richtlijnen van Anthropic, zoals duidelijk en direct zijn en voldoende context geven. Daarnaast lees ik onderzoek van Doshi en Hauser, waaruit blijkt dat AI ideeën individueel creatiever kan maken, maar dat de ideeën wel meer op elkaar gaan lijken. Daarom let ik erop dat mijn eindidee nog steeds mijn eigen invalshoek heeft.
+
+*Bronnen:*
+
+- Anthropic. (z.d.). Prompting best practices. Claude Docs. <https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct>
+- Dam, R. F., & Teo, Y. S. (z.d.). Stage 3 in the Design Thinking process: Ideate. Interaction Design Foundation. <https://ixdf.org/literature/article/stage-3-in-the-design-thinking-process-ideate>
+- Doshi, A. R., & Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. Science Advances, 10(28), Article eadn5290. <https://doi.org/10.1126/sciadv.adn5290>
+{: .bronnen}
+
+#### Wat probeer je bewust uit in de praktijk?
+
+Ik werk bij minimaal 3 ideeën voor een sportorganisatie volgens dezelfde stappen, verspreid over het blok:
+
+1. Ik bedenk zelf een idee en schrijf het uit, zonder AI (versie 1).
+2. Ik schrijf een duidelijke prompt met context, doelgroep en wat ik wil verbeteren.
+3. Ik bekijk wat de AI-tool voorstelt en markeer wat ik overneem en wat ik laat liggen.
+4. Ik maak mijn eindversie (versie 2) en schrijf op wat AI toevoegde en wat ik zelf heb gedaan.
+5. Ik probeer mijn prompt bij elk volgend idee te verbeteren, bijvoorbeeld door meer context of een voorbeeld toe te voegen.
+
+#### Welk bewijs laat zien dat je eraan hebt gewerkt?
+
+Per idee houd ik dezelfde vergelijking bij, zodat ik aan het einde van het blok kan laten zien wat AI toevoegde en wat mijn eigen inbreng was. Daarnaast vraag ik minimaal twee keer feedback aan een klasgenoot of docent op mijn eindversie en verwerk ik die.
+
+Als bewijs kan ik:
+
+- Mijn prompts en screenshots van de AI-antwoorden laten zien
+- Een vergelijking laten zien van mijn idee zonder AI (versie 1) en met AI (versie 2), voor minimaal 3 ideeën
+- Per idee laten zien wat AI toevoegde, wat ik overnam, wat ik niet overnam en waarom
+- Een logboek laten zien waarin ik bijhoud hoe mijn prompts per idee beter zijn geworden
+- Feedback van een klasgenoot of docent laten zien en hoe ik die heb verwerkt
+
+<div class="werk" markdown="1">
+
+#### Kennis ophalen
+
+Volgt nog
+
+#### Uitproberen
+
+Volgt nog
+
+#### Bewijs verzamelen
+
+Volgt nog
+
+#### Evalueren
+
+Volgt nog
+
+</div>
+
+### 1.1.2 Persoonlijk leerdoel
+{: #persoonlijk-leerdoel}
+
+Ik wil dit semester leren om overtuigender te presenteren, zodat ik mijn ideeën en adviezen duidelijk en met meer zelfvertrouwen kan overbrengen aan anderen.
+{: .doel}
+
+#### Welk doel kies je en waarom?
+
+Mijn persoonlijk leerdoel is om zelfverzekerder en beter te kunnen presenteren aan het einde van dit semester. Dit wil ik omdat ik denk dat presenteren iets is dat je heel je leven nog nodig gaat hebben en handig is om goed te kunnen in het bedrijfsleven.
+
+#### Waar sta je nu?
+
+Op dit moment merk ik dat ik vaak zenuwen krijg wanneer ik moet presenteren ook wanneer ik goed heb geleerd. Ook denk ik dat mijn presentaties nog professioneler kunnen. Daarnaast kan ik nog een betere opbouw gebruiken in mijn presentatie waardoor ik overtuigender ben.
+
+#### Wat wil je straks anders doen of beter kunnen?
+
+Ik wil aan het einde van het semester weten hoe je een presentatie goed kan opbouwen waardoor je beter de aandacht trekt en je overtuigender bent. Daarnaast wil ik dat mijn zenuwen weggaan of ten minste flink zijn verminderd waardoor ik er zelfverzekerder uitzie tijdens mijn presentatie.
+
+#### Welke kennis, theorie of methode gebruik je?
+
+Ik ga dit blok minstens 3 YouTube-video's bekijken over presentatietechnieken. Ook ga ik op het internet kijken naar tips hoe je minder zenuwachtig kan overkomen tijdens het presenteren en hoe je dit oefent.
+
+*Bronnen:*
+
+- Tim Kutzke NLP & Hypnose Coaching. (2026, 9 augustus). Spreekangst overwinnen - Tim Kutzke Mind Coaching & Training. Tim Kutzke Mind Coaching & Training. <https://nlp-hypnose-coaching.nl/spreekangst-overwinnen/?gad_source=1&gad_campaignid=24109078284&gbraid=0AAAAADLcN7BzGTlhK3H64LQfca4nuSuDD&gclid=Cj0KCQjw2OnUBhC2ARIsACKyfaEli_qmT75ca14rORt0WolnRz-486Hyw1C4U2aAvXnMnNniqZSPQoAaAnC3EALw_wcB>
+- Vuur en Schenen– Persoonlijke coaching bij spreekangst. (z.d.). <https://vuurenschenen.nl/?gad_source=1&gad_campaignid=1676583100&gbraid=0AAAAADvde7NH41x8pdan8vUxOUlnzU5-U&gclid=Cj0KCQjw2OnUBhC2ARIsACKyfaEVPaDP39he2hsCuXGsVtH5Vux417ohY7qC5E3qd2mRhdmhREKVFiEaAnNXEALw_wcB>
+- Expert Academy. (2018, 23 augustus). Hoe geef ik een goede presentatie of spreekbeurt? \[Video\]. YouTube. <https://www.youtube.com/watch?v=Eq01FR5BgDY>
+- Pubmed.ncbi.nlm.nih.gov. (z.d.). <https://pubmed.ncbi.nlm.nih.gov/15256638/>
+- <https://pubmed.ncbi.nlm.nih.gov/21427656/>
+{: .bronnen}
+
+#### Wat probeer je bewust uit in de praktijk?
+
+Na mijn onderzoek naar presenteren ga ik iedere week minimaal 30 minuten oefenen met presenteren. Ik oefen hierbij vooral met de opbouw van mijn presentatie, mijn houding, stemgebruik en het overtuigend overbrengen van mijn boodschap. Voor iedere presentatie dit blok maak ik vooraf een duidelijke opbouw en oefen ik de presentatie minimaal twee keer hardop.
+
+#### Welk bewijs laat zien dat je eraan hebt gewerkt?
+
+Voor minimaal drie presentaties vraag ik na afloop feedback aan een klasgenoot of docent. Ik vraag hierbij specifiek feedback op mijn zelfvertrouwen, presentatieopbouw en overtuigingskracht. De feedback verwerk ik vervolgens in mijn volgende presentatie.
+
+Als bewijs kan ik:
+
+- Mijn feedback en beoordelingen van mijn presentaties vergelijken met die van vorig jaar.
+- Een blog bijhouden van hoe het verloopt
+
+<div class="werk" markdown="1">
+
+#### Mijn actieve werk aan mijn ontwikkeling
+
+##### Terugblik blok 1
+
+Mijn persoonlijk semesterdoel is om overtuigender en zelfverzekerder te presenteren. In blok 1 haalde ik eerst kennis op uit een video van Expert Academy en online bronnen over presenteren en spreekangst. Ik leerde dat je beter kunt openen met iets onverwachts dan met “Goedemorgen, mijn naam is…”, en dat je eerst hardop moet vertellen wat je publiek moet onthouden voordat je slides maakt. Dat probeerde ik uit bij mijn Engelse pitch: ik opende met een vraag en had meteen de aandacht van mijn team en de docent. Door goede voorbereiding kreeg ik 2 van mijn 3 landen door. Ook in mijn Engelse presentaties kreeg ik positieve feedback: ik sprak zelfverzekerd en duidelijk, was levendig en introduceerde en sloot mijn stuk netjes af. Vergeleken met vorig jaar, toen ik moeite had met woorden zoeken en zichtbaar zenuwachtig was, is mijn groei duidelijk.
+
+Mijn doel is nog niet helemaal behaald. Mijn zenuwachtigheid zit niet meer in het praten zelf, maar is nog zichtbaar in mijn lichaamstaal: ik beweeg veel met mijn handen, voeten en lichaam, waardoor ik minder rustig overkom dan ik wil. Mijn Engelse pitch was bovendien iets aan de korte kant. In blok 2 blijf ik daarom aan dit doel werken, met focus op rustiger staan en bewuster gebaren maken, zodat ik nog zelfverzekerder en duidelijker presenteer.
+
+##### Kennis ophalen
+
+Volgt nog
+
+##### Uitproberen
+
+In de les Fanbase (Case Velocity Racing) heb ik samen met Wassim ons idee mondeling gepitcht. Dit is een eerste stap voor mijn doel om overtuigender en zelfverzekerder te presenteren. Ik opende met een vraag en een korte inleiding, een techniek die ik vorig blok ook al gebruikte bij mijn Engelse pitch. Daarna pitchte ik de laatste 2 stappen van de customer journey. Ik heb op mijn lichaamstaal gelet door mijn verhaal ook non-verbaal duidelijker te maken. Robert gaf aan dat onze pitch erg sterk was en dat we sterk binnenkwamen met een vraag. We pitchten zittend, dus ik kon minder bewegen en werd minder snel zenuwachtig in bijvoorbeeld mijn benen. Staand pitchen moet ik daarom nog laten zien.
+
+##### Bewijs verzamelen
+
+Volgt nog
+
+##### Evalueren
+
+Mijn eerste presentatie van het blok ging bij mij aardig goed. We moesten namelijk de BMC presenteren en als feedback kreeg ik persoonlijk dat ik duidelijk te horen was en …
+
+#### Bewijzen
+
+Volgt nog
+
+</div>

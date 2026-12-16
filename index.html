@@ -1,0 +1,132 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Portfolio Business Development | Daan Schmidt</title>
+  <link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+
+<header class="voorkant">
+  <h1>PORT<br>FOLIO.</h1>
+  <div class="voorkant-info">
+    <p>Semester 2, 2026<br><strong>Business Development</strong><br>Presented By: Daan Schmidt</p>
+    <span aria-hidden="true"></span>
+  </div>
+  <div class="voorkant-onder">
+    <ul>
+      <li>Gregory van Hout</li>
+      <li>Robert van Oostwaard</li>
+      <li>Derek Lomax</li>
+    </ul>
+    <p>CE2F1, Commerciële economie, Amsterdam</p>
+  </div>
+</header>
+
+<nav class="menu" aria-label="Onderdelen">
+  <a href="#inhoud">Inhoud</a>
+  <a href="#wie-ben-ik">Wie ben ik?</a>
+  <a href="#leerdoelen">Leerdoelen</a>
+  <a href="#leeruitkomsten">Leeruitkomsten</a>
+  <a href="#ce-skills">CE-skills</a>
+  <a href="#terugblik">Terugblik</a>
+  <a href="#conclusie">Conclusie</a>
+  <a href="#feedbacklogboek">Feedbacklogboek</a>
+  <a href="#bijlagen">Bijlagen</a>
+</nav>
+
+<main>
+
+  <section id="inhoud" class="inhoud">
+    <h2>Inhoud.</h2>
+    <ol>
+      <li><span>00</span><a href="#wie-ben-ik">Wie ben ik?</a></li>
+      <li><span>01</span><a href="#leerdoelen">Mijn leerdoelen</a>
+        <p><a href="#ce-skilldoel">1.1 CE-skilldoel</a><a href="#persoonlijk-leerdoel">1.1.2 Persoonlijk leerdoel</a></p></li>
+      <li><span>02</span><a href="#leeruitkomsten">Leeruitkomsten en bewijs</a>
+        <p><a href="#lu1-lu2">2.1 LU1 en LU2</a><a href="#lu3-lu4">2.2 Verdiepend: LU3 en LU4</a></p></li>
+      <li><span>03</span><a href="#ce-skills">CE-skills van de challenge</a>
+        <p><a href="#creativiteit">Creativiteit</a><a href="#zelfsturing">Zelfsturing</a><a href="#communicatie">Communicatie</a><a href="#samenwerken">Samenwerken</a></p></li>
+      <li><span>04</span><a href="#terugblik">Betekenisvolle terugblik</a></li>
+      <li><span>05</span><a href="#conclusie">Conclusie: beroepsrol en richting niveau 3</a></li>
+      <li><span>06</span><a href="#feedbacklogboek">Feedbacklogboek</a></li>
+      <li><span>07</span><a href="#bijlagen">Bijlagen / extra bewijs</a></li>
+    </ol>
+  </section>
+
+  <section id="wie-ben-ik" class="deel">
+    <div class="kop"><h2>Wie ben ik?</h2>
+      <div class="fotos">
+        <img src="foto-daan.jpg" alt="Daan aan tafel in een restaurant">
+        <img src="foto-voetbal.jpg" alt="Voetbalwedstrijd bij de jeugd, gezichten onherkenbaar gemaakt">
+      </div>
+    </div>
+    <div class="tekst">{% capture deel %}{% include_relative 00-wie-ben-ik.md %}{% endcapture %}{{ deel | markdownify }}</div>
+  </section>
+
+  <section id="leerdoelen" class="deel">
+    <div class="kop"><h2>Mijn leerdoelen.</h2>
+      <p><a href="#ce-skilldoel">1.1 CE-skilldoel</a><a href="#persoonlijk-leerdoel">1.1.2 Persoonlijk leerdoel</a></p></div>
+    <div class="tekst">{% capture deel %}{% include_relative 01-leerdoelen.md %}{% endcapture %}{{ deel | markdownify }}</div>
+  </section>
+
+  <section id="leeruitkomsten" class="deel">
+    <div class="kop"><h2>Leeruitkomsten en bewijs.</h2>
+      <p><a href="#lu1-lu2">2.1 LU1 en LU2</a><a href="#lu3-lu4">2.2 LU3 en LU4</a></p></div>
+    <div class="tekst">{% capture deel %}{% include_relative 02-leeruitkomsten.md %}{% endcapture %}{{ deel | markdownify }}</div>
+  </section>
+
+  <section id="ce-skills" class="deel">
+    <div class="kop"><h2>CE-skills van de challenge</h2>
+      <p><a href="#creativiteit">Creativiteit</a><a href="#zelfsturing">Zelfsturing</a><a href="#communicatie">Communicatie</a><a href="#samenwerken">Samenwerken</a></p></div>
+    <div class="tekst">{% capture deel %}{% include_relative 03-ce-skills.md %}{% endcapture %}{{ deel | markdownify }}</div>
+  </section>
+
+  <section id="terugblik" class="deel">
+    <div class="kop"><h2>Betekenisvolle terugblik.</h2></div>
+    <div class="tekst">{% capture deel %}{% include_relative 04-terugblik.md %}{% endcapture %}{{ deel | markdownify }}</div>
+  </section>
+
+  <section id="conclusie" class="deel">
+    <div class="kop"><h2>Conclusie - beroepsrol en richting niveau 3</h2></div>
+    <div class="tekst">{% capture deel %}{% include_relative 05-conclusie.md %}{% endcapture %}{{ deel | markdownify }}</div>
+  </section>
+
+  <section id="feedbacklogboek" class="deel">
+    <div class="kop"><h2>Feedbacklogboek</h2></div>
+    <div class="tekst">{% capture deel %}{% include_relative 06-feedbacklogboek.md %}{% endcapture %}{{ deel | markdownify }}</div>
+  </section>
+
+  <section id="bijlagen" class="deel">
+    <div class="kop"><h2>Bijlagen / extra bewijs</h2></div>
+    <div class="tekst">{% capture deel %}{% include_relative 07-bijlagen.md %}{% endcapture %}{{ deel | markdownify }}</div>
+  </section>
+
+</main>
+
+<footer>
+  <p class="dank"><span>THANK YOU</span><span aria-hidden="true">THANK YOU</span></p>
+  <div>
+    <p>2026</p>
+    <p><strong>Email</strong><br><a href="mailto:Daan.schmidt@hva.nl">Daan.schmidt@hva.nl</a></p>
+    <p><strong>Address</strong><br>Amsterdam</p>
+  </div>
+</footer>
+
+<script>
+  // "Volgt nog" krijgt automatisch een stippelrand, een status krijgt een kleurbolletje.
+  document.querySelectorAll('main p, main dd, main h4').forEach(function (el) {
+    var tekst = el.textContent.trim();
+    if (tekst === 'Volgt nog') el.classList.add('volgt');
+    if (el.tagName === 'DD' && /^(groen|oranje|rood|geen kleur)$/i.test(tekst)) {
+      el.classList.add('status', tekst.toLowerCase().replace(' ', '-'));
+    }
+  });
+</script>
+</body>
+</html>
