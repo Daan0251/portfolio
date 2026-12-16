@@ -93,6 +93,8 @@ h2 { color: var(--indigo); font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.7re
 
 dl { display: grid; grid-template-columns: 11rem minmax(0, 1fr); margin: 0 0 1.5rem; }
 dt, dd { border-bottom: 1px solid var(--lijn); padding: .8rem 0; margin: 0; }
+dd p { margin: 0 0 .9rem; }
+dd p:last-child { margin-bottom: 0; }
 dt { font-weight: 700; font-size: .9rem; padding-right: 1rem; }
 .skill { border-top: 2px solid var(--indigo); margin: 2rem 0; }
 .skill h4 { margin: .9rem 0 .25rem; }

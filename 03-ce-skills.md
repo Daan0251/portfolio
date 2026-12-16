@@ -81,13 +81,18 @@ Bewijs
 
 <div class="skill" markdown="1">
 
-#### Volgt nog
+#### Buiten school: mijn werk bij Van der Valk in Akersloot
 
 Welk gedrag heb ik ingezet?
-: Volgt nog
+
+: Ik werk bij Van der Valk in Akersloot. En ik stond bij de gebakskast/koffiehoek. Mijn baas legde nieuwe banketten neer. Die liggen namelijk op de gebakskast, mensen kunnen deze voor 10 euro per stuk kopen om mee naar huis te nemen. Dit gaat namelijk in samenwerking met bakkerij Putter.
+
+  Ik heb in al de tijd dat ik werk bij Van der Valk nog nooit zo’n banket verkocht. Dus daarom was ik benieuwd en vroeg ik aan mijn baas: Verkopen we die dingen weleens eigenlijk? Waarop hij antwoordde: Nou, ongeveer gemiddeld 10 per week, dit is 100 euro omzet per week. Wat voor Van der Valk eigenlijk helemaal niks is, aangezien die ook nog vertelde dat 9 euro van deze 10 euro naar bakkerij Putter gaat.
+
+  Ik was hier best verbaasd over en vroeg: Waarom is dit dan interessant voor Van der Valk? Waarop hij reageerde met: Op elke banketstaaf die wij verkopen, krijgen wij meer korting op de inkoop van de rest van het gebak, hier ligt de echte winst.
 
 Effect op product of samenwerking
-: Volgt nog
+: Dit korte gesprek heeft mij meer commercieel inzicht en bewustwording gegeven. Het heeft mij namelijk geleerd dat als je een samenwerking aangaat je niet altijd direct iets aan elkaar hoeft te geven, maar dat dit ook indirect veel waarde voor beide partijen kan opleveren.
 
 Bewijs
 : Volgt nog
