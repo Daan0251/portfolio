@@ -173,15 +173,15 @@ Mijn aandeel
 
 - **Samenwerken:** ik in het draaiboek verdeelde wie welk thema deed en de slides van mijn groep controleerde, zodat het document één geheel werd.
 - **Zelfsturing:** ik zelf respondenten zocht en, toen er last-minute mensen afzegden, met mijn team in school nieuwe deelnemers vond.
-- **Creativiteit:** we met brainstormen, ook met AI, vier ideeën bedachten en het idee kozen dat alle drie de fanwaarden raakt.
+- **Creativiteit:** we met het SCAMPER-model en brainstormen, ook met AI, vier ideeën bedachten en het idee kozen dat alle drie de fanwaarden raakt.
 
 ##### Verdiepend
 
-In sprint 2 gingen we van de businesskans uit de Fansafari naar een concept. We brainstormden, ook met AI, en kwamen op vier ideeën: een Friends Tournament, HOCKEY5s als competitie, HOCKEY5s-wedstrijden binnen de 11-tegen-11-competitie en HOCKEY5s-evenementen naast grote toernooien zoals het WK. We kozen het Hockey5s Friends Tournament, omdat het alle drie de fanwaarden raakt: gezelligheid, vrijheid en plezier. Je schrijft je per toernooi in met vrienden, zonder lidmaatschap, via de Mijn Hockey-app, en na de wedstrijden is er een bbq, een shoot-outchallenge en een feestavond. Ons eerste prototype was een storyboard in 8 stappen, van een Instagram-post tot "tot de volgende keer".
+In sprint 2 gingen we van de businesskans uit de Fansafari naar een concept. We gebruikten het SCAMPER-model en brainstormden, ook met AI, en kwamen zo op vier ideeën: een Friends Tournament, HOCKEY5s als competitie, HOCKEY5s-wedstrijden binnen de 11-tegen-11-competitie en HOCKEY5s-evenementen naast grote toernooien zoals het WK. We kozen het Hockey5s Friends Tournament, omdat het alle drie de fanwaarden raakt: gezelligheid, vrijheid en plezier. Je schrijft je per toernooi in met vrienden, zonder lidmaatschap, via de Mijn Hockey-app, en na de wedstrijden is er een bbq, een shoot-outchallenge en een feestavond. Ons eerste prototype was een storyboard in 8 stappen, van een Instagram-post tot "tot de volgende keer".
 
 Om het te testen maakte ik het draaiboek voor de focusdiscussie, met de onderzoeksvraag hoe jongeren reageren en wat nodig is om ze mee te laten doen, te laten blijven en terug te laten komen. Ik vond 4 respondenten en opende en leidde het gesprek met 8 jongeren tussen 16 en 24 jaar, met en zonder hockeyachtergrond. De reacties waren positief ("dat is wel een goed concept") en het sociale deel bleek net zo belangrijk als het hockey. Er waren ook tegenvallers: niet iedereen vindt hockey leuk, ze willen maximaal €10 tot €20 betalen en maar eens per drie maanden tot eens per jaar meedoen. Het werkt dus als een schaars evenement, niet als vaste competitie. Daarom maakten we de Instagram-post concreet (datum, tijd, €15 p.p.) en voegden we een terugkom-bonus toe. Het idee voor een andere sport hebben we niet verwerkt, omdat de opdracht over HOCKEY5s gaat.
 
-Lastig was dat de focusdiscussie door afzeggingen en een laat beschikbaar lokaal maar ongeveer 15 minuten duurde, en dat de deelnemers weinig met elkaar in discussie gingen. Ik heb geleerd dat je vragen neutraal moet stellen en dat stellingen met kaartjes helpen om iedereen aan het woord te krijgen. De feedback was dat de stappen nog beter op elkaar moeten aansluiten en dat onze eigen bijdrage duidelijker moet. Daarom laat ik hier precies zien wat ik deed, en in sprint 3 houden we bij wie wat doet. In het assessment kan ik uitleggen hoe de focusdiscussie ons concept veranderde. Niet zichtbaar in het eindproduct is dat ik de slides van de anderen heb gecontroleerd en dat we ter plekke nieuwe deelnemers moesten zoeken.
+Lastig was dat de focusdiscussie maar ongeveer 15 minuten duurde in plaats van de 70 minuten uit ons draaiboek, omdat er de hele tijd een docent in het lokaal zijn les wilde voorbereiden. Daardoor moesten we het draaiboek flink inkorten. Ook gingen de deelnemers weinig met elkaar in discussie. Ik heb geleerd dat je vragen neutraal moet stellen en dat stellingen met kaartjes helpen om iedereen aan het woord te krijgen. De feedback was dat de stappen nog beter op elkaar moeten aansluiten en dat onze eigen bijdrage duidelijker moet. Daarom laat ik hier precies zien wat ik deed, en in sprint 3 houden we bij wie wat doet. In het assessment kan ik uitleggen hoe de focusdiscussie ons concept veranderde. Niet zichtbaar in het eindproduct is dat ik de slides van de anderen heb gecontroleerd en dat we ter plekke nieuwe deelnemers moesten zoeken.
 
 ##### Bewijzen
 
@@ -190,7 +190,7 @@ Lastig was dat de focusdiscussie door afzeggingen en een laat beschikbaar lokaal
 
 **Screenshot 1: Draaiboek focusdiscussie**
 
-Volgt nog
+[![Eerste pagina van mijn draaiboek voor de focusdiscussie](lu3-draaiboek.jpg)](lu3-draaiboek.jpg)
 
 Dit is het draaiboek dat ik voor de focusdiscussie heb gemaakt. Hierin staan de onderzoeksvraag, de klantinzichten die we wilden toetsen, de verdeling van de thema's over het team en de afspraken over toestemming en anonimiteit. Zo laat ik zien dat ik de test heb opgezet.
 
@@ -201,7 +201,7 @@ Dit is het draaiboek dat ik voor de focusdiscussie heb gemaakt. Hierin staan de 
 
 Volgt nog
 
-Dit is de Ideate-fase. Met brainstormen, ook met AI, bedachten we vier ideeën en per idee keken we welke fanwaarde het raakt. We kozen het Hockey5s Friends Tournament, omdat het gezelligheid, vrijheid en plezier alle drie raakt.
+Dit is de Ideate-fase. Met het SCAMPER-model en brainstormen, ook met AI, bedachten we vier ideeën en per idee keken we welke fanwaarde het raakt. We kozen het Hockey5s Friends Tournament, omdat het gezelligheid, vrijheid en plezier alle drie raakt.
 
 </div>
 <div markdown="1">
@@ -217,7 +217,7 @@ Hier zie je hoe ons storyboard veranderde na de test. De Instagram-post en de ui
 
 **Screenshot 4: Mijn reflectie op de focusdiscussie**
 
-Volgt nog
+[![Eerste pagina van mijn persoonlijke reflectie op de focusdiscussie](lu3-reflectie.jpg)](lu3-reflectie.jpg)
 
 Dit is mijn persoonlijke reflectie op de focusdiscussie die ik leidde. Ik beschrijf wat goed ging, zoals doorvragen als iemand alleen "interessant" zei, en wat lastig was, zoals deelnemers met elkaar laten discussiëren. Mijn leerpunten neem ik mee naar volgende gesprekken.
 
