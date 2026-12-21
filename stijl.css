@@ -113,6 +113,18 @@ dd.volgt { font-style: italic; }
 .bewijzen img { width: 100%; border: 1px solid var(--lijn); border-radius: .4rem; margin-bottom: .5rem; }
 .bewijzen p { margin-bottom: .6rem; }
 
+/* Leeruitkomsten: uitleg links, bewijzen rechts */
+#leeruitkomsten { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+#leeruitkomsten .kop { position: static; }
+#leeruitkomsten .kop p a { display: inline-block; margin: 0 1.5rem .4rem 0; }
+#leeruitkomsten .tekst { max-width: none; }
+.leeruitkomst { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); column-gap: 3rem; align-items: start; }
+.leeruitkomst > .opdracht { grid-column: 1 / -1; margin-bottom: 1rem; }
+.lu-tekst, .lu-bewijs { min-width: 0; }
+.lu-bewijs { border-left: 2px solid var(--lijn); padding-left: 1.5rem; }
+.lu-bewijs > h5:first-child { margin-top: .8rem; }
+.lu-bewijs .bewijzen { grid-template-columns: 1fr; gap: 2rem; }
+
 /* Terugblik */
 .blok { background: var(--ijs); color: var(--indigo); border-radius: 1.5rem; padding: 1.5rem 1.75rem .75rem; margin-bottom: 1.5rem; }
 .blok h3 { margin: 0 0 .5rem !important; font-size: 1.5rem !important; }
@@ -126,6 +138,11 @@ footer div { display: flex; flex-wrap: wrap; gap: 1rem 4rem; border-top: 2px sol
 footer div p { margin: 0; }
 footer div p:first-child { margin-right: auto; }
 footer a { color: #fff; }
+
+@media (max-width: 64rem) {
+  .leeruitkomst { grid-template-columns: minmax(0, 1fr); }
+  .lu-bewijs { border-left: 0; padding-left: 0; }
+}
 
 /* Telefoon */
 @media (max-width: 52rem) {
