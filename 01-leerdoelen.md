@@ -50,15 +50,38 @@ Als bewijs kan ik:
 
 #### Kennis ophalen
 
-Volgt nog
+Om AI beter in te zetten keek ik drie YouTube-video's over hoe je Claude efficiënt gebruikt:
+
+- **"Give Me 26 minutes, I'll Give You 10,000 hours of Claude Knowledge" (Iman Gadzhi).** Hieruit leerde ik dat Claude niet alleen vragen beantwoordt, maar ook in mappen op je eigen computer kan werken. Ook leerde ik welk model je voor welke taak gebruikt en hoe geheugen en vaste werkwijzen (skills) je tijd besparen.
+- **"Give Me 24 minutes, I'll Give You 1,000+ hours of Claude Knowledge" (Iman Gadzhi).** Deze video legt de 10/80/10-regel uit: jij geeft de eerste 10% context, Claude doet 80% van het werk en jij verbetert de laatste 10%. Ook leerde ik om documenten te uploaden in plaats van alles over te typen, en Claude eerst vragen te laten stellen voordat hij begint.
+- **"This NEW Prompting Technique Will Make You Better Than 99%..." (Chase AI).** Hieruit leerde ik om Claude een duidelijke rol en een groot, concreet doel te geven, bijvoorbeeld "maak dit 100x beter" in plaats van "maak dit beter". Zo zoekt hij verder dan de makkelijkste oplossing. Wel moet je zelf controleren of het resultaat klopt.
+
+Dit sluit aan bij de promptrichtlijnen van Anthropic die ik al gebruikte: duidelijk en direct zijn en voldoende context geven.
+
+*Bronnen:*
+
+- Chase AI. (2026). This new prompting technique will make you better than 99%... \[Video\]. YouTube.
+- Gadzhi, I. (2026a). Give me 24 minutes, I'll give you 1,000+ hours of Claude knowledge \[Video\]. YouTube.
+- Gadzhi, I. (2026b). Give me 26 minutes, I'll give you 10,000 hours of Claude knowledge \[Video\]. YouTube.
+{: .bronnen}
 
 #### Uitproberen
 
-Volgt nog
+1. **Bewijzenmap.** Na de video's liet ik op 17 december Claude voor het eerst een map op mijn laptop maken: "Bewijzen portflow - BD2". Ik gaf de opdracht om mijn galerij, de map J2 - Business Development en de WhatsApp-chat met mezelf te doorzoeken en elk bewijs kort te benoemen, bijvoorbeeld "B1 - Foto ...". Binnen een kwartier stonden er 65 genummerde bewijzen in de map. Dat scheelde me veel tijd en nu heb ik al mijn bewijzen overzichtelijk bij elkaar. Mijn eigen inbreng was bepalen wat erin moest, waar Claude moest zoeken en hoe de bestanden heten.
+2. **Deze website.** Mijn portfolio stond eerst in Canva. Met Claude heb ik er voor het eerst een eigen website van gemaakt, en dat is dit portfolio. Ik paste de 10/80/10-regel toe: ik gaf mijn Canva-portfolio en mijn eigen teksten als context, Claude bouwde de site en ik bepaalde de laatste stap. Zo vroeg ik om de bewijzen naast de uitleg te zetten, zodat het overzichtelijker leest.
+3. **Sprint 2.** Ons gekozen idee, het Hockey5s Friends Tournament, kwam uit brainstormen met AI. In ons teamdocument hebben we verantwoord waarvoor we Claude gebruikten.
 
 #### Bewijs verzamelen
 
-Volgt nog
+De drie video's die ik heb gekeken:
+
+<div class="bewijs-klein" markdown="1">
+[![Video Give Me 26 minutes van Iman Gadzhi](ce-video-claude-26.jpg)](ce-video-claude-26.jpg)
+[![Video Give Me 24 minutes van Iman Gadzhi](ce-video-claude-24.jpg)](ce-video-claude-24.jpg)
+[![Video The 100x Prompt van Chase AI](ce-video-100x-prompt.jpg)](ce-video-100x-prompt.jpg)
+</div>
+
+Daarnaast laten mijn bewijzenmap (B1 tot en met B68) en deze website zelf zien wat ik met deze kennis heb gedaan.
 
 #### Evalueren
 
