@@ -11,6 +11,9 @@ Op basis van een gegeven business development vraagstuk een vernieuwend business
 
 </div>
 
+<div class="lu-tekst" markdown="1">
+
+
 Opdracht/Touchpoint
 : Volgt nog
 
@@ -29,6 +32,10 @@ Mijn aandeel
 ##### Deze CE-skills hebben mij geholpen bij LU1, omdat:
 
 Volgt nog
+
+</div>
+
+<div class="lu-bewijs" markdown="1">
 
 ##### Bewijzen
 
@@ -56,6 +63,8 @@ Volgt nog
 </div>
 </div>
 
+</div>
+
 </article>
 
 <article class="leeruitkomst" markdown="1">
@@ -67,6 +76,9 @@ Volgt nog
 Op basis van kwalitatief onderzoek relevante inzichten vertalen naar businesskansen voor een nieuw of verbeterd businessconcept
 
 </div>
+
+<div class="lu-tekst" markdown="1">
+
 
 Opdracht/Touchpoint
 : Fansafari (sprint 1): interviews, observaties, analyse, socrado en kennisbites
@@ -97,6 +109,10 @@ Voor LU2 heb ik 8 interviews gehouden en 3 observaties gedaan voor de KNHB. Mijn
 De feedback was dat iedereen grip moet hebben op alle onderdelen, dat we regelmatig moeten reflecteren op de uitkomsten en vaker moeten sparren, en dat we het commerciële aspect voor de KNHB moeten meenemen en de verdieping in moeten gaan. Het commerciële aspect neem ik mee naar sprint 2 en 3. In onze businesskans noemen we deelnamegelden en sponsoring, maar de betalingsbereidheid hebben we nog niet onderzocht.
 
 Ik heb geleerd dat je onderzoek betrouwbaarder wordt als je meerdere interviews en observaties naast elkaar zet. Dat kwam ook terug in mijn Socrado-oefening, die ik in 20 minuten helemaal voltooide. Ik leerde ook dat je niet alleen moet bouwen op wat mensen zeggen, maar ook op wat je zelf ziet. In het assessment kan ik uitleggen hoe we van interviews naar een businesskans kwamen. Niet zichtbaar in het eindproduct is dat ik mijn team heb aangespoord om hun data ook in de foliomethode te zetten, dit laat zien dat ik goed in de leerstof zit en ik aan mijn Leiderschap en Samenwerken werk.
+
+</div>
+
+<div class="lu-bewijs" markdown="1">
 
 ##### Bewijzen
 
@@ -139,6 +155,8 @@ Dit zijn de resultaten van mijn 8 interviews, per vraag naast elkaar gezet in de
 </div>
 </div>
 
+</div>
+
 </article>
 
 ### 2.2 Verdiepend: LU3 en LU4
@@ -153,6 +171,9 @@ Dit zijn de resultaten van mijn 8 interviews, per vraag naast elkaar gezet in de
 Design Thinking toepassen om daarmee de kwaliteit van de oplossing te verhogen
 
 </div>
+
+<div class="lu-tekst" markdown="1">
+
 
 Opdracht/Touchpoint
 : Sprintopdracht 2: Prototype (Ideate en Prototype), met de focusdiscussie
@@ -182,6 +203,10 @@ In sprint 2 gingen we van de businesskans uit de Fansafari naar een concept. We 
 Om het te testen maakte ik het draaiboek voor de focusdiscussie, met de onderzoeksvraag hoe jongeren reageren en wat nodig is om ze mee te laten doen, te laten blijven en terug te laten komen. Ik vond 4 respondenten en opende en leidde het gesprek met 8 jongeren tussen 16 en 24 jaar, met en zonder hockeyachtergrond. De reacties waren positief ("dat is wel een goed concept") en het sociale deel bleek net zo belangrijk als het hockey. Er waren ook tegenvallers: niet iedereen vindt hockey leuk, ze willen maximaal €10 tot €20 betalen en maar eens per drie maanden tot eens per jaar meedoen. Het werkt dus als een schaars evenement, niet als vaste competitie. Daarom maakten we de Instagram-post concreet (datum, tijd, €15 p.p.) en voegden we een terugkom-bonus toe. Het idee voor een andere sport hebben we niet verwerkt, omdat de opdracht over HOCKEY5s gaat.
 
 Lastig was dat de focusdiscussie maar ongeveer 15 minuten duurde in plaats van de 70 minuten uit ons draaiboek, omdat er de hele tijd een docent in het lokaal zijn les wilde voorbereiden. Daardoor moesten we het draaiboek flink inkorten. Ook gingen de deelnemers weinig met elkaar in discussie. Ik heb geleerd dat je vragen neutraal moet stellen en dat stellingen met kaartjes helpen om iedereen aan het woord te krijgen. De feedback was dat de stappen nog beter op elkaar moeten aansluiten en dat onze eigen bijdrage duidelijker moet. Daarom laat ik hier precies zien wat ik deed, en in sprint 3 houden we bij wie wat doet. In het assessment kan ik uitleggen hoe de focusdiscussie ons concept veranderde. Niet zichtbaar in het eindproduct is dat ik de slides van de anderen heb gecontroleerd en dat we ter plekke nieuwe deelnemers moesten zoeken.
+
+</div>
+
+<div class="lu-bewijs" markdown="1">
 
 ##### Bewijzen
 
@@ -224,6 +249,8 @@ Dit is mijn persoonlijke reflectie op de focusdiscussie die ik leidde. Ik beschr
 </div>
 </div>
 
+</div>
+
 </article>
 
 <article class="leeruitkomst" markdown="1">
@@ -235,6 +262,9 @@ Dit is mijn persoonlijke reflectie op de focusdiscussie die ik leidde. Ik beschr
 Fanbase Business Developer: Het identificeren van specifieke fanwaarden van sportdoelgroepen om tot een duurzaam verdienmodel (in de sport) te komen.
 
 </div>
+
+<div class="lu-tekst" markdown="1">
+
 
 Opdracht/Touchpoint
 : Contest klasopdracht Case B: Velocity Racing (Formule 1)
@@ -266,6 +296,10 @@ Voor die fan bedachten we een vernieuwde Team-app met gamification. Ik bedacht d
 
 In het assessment kan ik uitleggen hoe we van fanwaarden via de fan journey (van awareness tot advocacy) tot een concept kwamen waarmee de avid fan meer uitgeeft. Niet zichtbaar in het eindproduct is dat we op papier werkten en dat de pitch mondeling en zittend was. Ook zie je niet dat dit een van de eerste keren was dat ik met Wassim samenwerkte.
 
+</div>
+
+<div class="lu-bewijs" markdown="1">
+
 ##### Bewijzen
 
 <div class="bewijzen" markdown="1">
@@ -290,6 +324,8 @@ Volgt nog
 Volgt nog
 
 </div>
+</div>
+
 </div>
 
 </article>
