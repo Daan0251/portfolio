@@ -305,23 +305,29 @@ In het assessment kan ik uitleggen hoe we van fanwaarden via de fan journey (van
 <div class="bewijzen" markdown="1">
 <div markdown="1">
 
-**Screenshot 1**
+**Screenshot 1: De case Velocity Racing**
 
-Volgt nog
+[![Opdrachtblad Case B Velocity Racing, Formule 1](lu4-case.jpg)](lu4-case.jpg)
 
-</div>
-<div markdown="1">
-
-**Screenshot 2**
-
-Volgt nog
+Dit is de klasopdracht: Case B, Velocity Racing, een Formule 1-team met 2,1 miljoen volgers en een beperkt digitaal marketingbudget. We werkten zonder laptop, op papier, in drie stappen: Fan Value Map, 5W Canvas en Digital Fan Journey, en sloten af met een pitch.
 
 </div>
 <div markdown="1">
 
-**Screenshot 3**
+**Screenshot 2: 5W Canvas en Fan Value Map**
 
-Volgt nog
+[![Ingevuld 5W Canvas en Fan Value Map van Wassim en Daan](lu4-canvas-fanvaluemap.jpg)](lu4-canvas-fanvaluemap.jpg)
+
+Dit zijn ons 5W Canvas en onze Fan Value Map, die Wassim en ik samen invulden. In het canvas beschrijven we de avid fan en de vernieuwde Team-app met stempelkaart, status en bundelpakket. In de Fan Value Map staat de waarde per niveau: functioneel (bundelpakket met vlucht en ticket, één account voor alle kanalen), emotioneel (fanstatus met kortingen) en sociaal (stempelkaart en een filter met je favoriete team).
+
+</div>
+<div markdown="1">
+
+**Screenshot 3: Digital Fan Journey**
+
+[![Ingevuld werkblad Digital Fan Journey en Fan Tech Stack](lu4-fanjourney.jpg)](lu4-fanjourney.jpg)
+
+Dit is ons werkblad Digital Fan Journey. Per fase koppelden we ons concept aan een tool: flyers en posters met QR-codes bij awareness, één login bij acquisition, de stempelkaart bij engagement en statusbadges bij loyalty. Bij advocacy bedachten we dat je korting krijgt als je een vriend meeneemt naar de app. De laatste 2 stappen van deze journey heb ik gepitcht.
 
 </div>
 </div>
