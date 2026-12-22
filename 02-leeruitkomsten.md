@@ -132,7 +132,7 @@ Dit is mijn voltooide Socrado-oefening over kwalitatief onderzoek, die ik in 20 
 
 [![Kennisbite over de foliomethode](lu2-foliomethode.jpg)](lu2-foliomethode.jpg)
 
-Dit is de kennisbite "Wat is kwalitatief onderzoek?" over de analyse en de foliomethode. Ik heb de kennisclip afgerond en de kennis meegenomen naar het project. Ik zette de antwoorden van mijn 8 interviews per vraag in een folio-tabel. Ik spoorde mijn teamgenoten aan om dat ook te doen, waardoor we de 32 interviews makkelijk konden vergelijken en de analyse veel sneller ging.
+Dit is de kennisbite "Wat is kwalitatief onderzoek?" over de analyse en de foliomethode. Ik heb de kennisbite afgerond en de kennis meegenomen naar het project. Ik zette de antwoorden van mijn 8 interviews per vraag in een folio-tabel. Ik spoorde mijn teamgenoten aan om dat ook te doen, waardoor we de 32 interviews makkelijk konden vergelijken en de analyse veel sneller ging.
 
 </div>
 <div markdown="1">
