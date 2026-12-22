@@ -224,7 +224,7 @@ Dit is het draaiboek dat ik voor de focusdiscussie heb gemaakt. Hierin staan de 
 
 **Screenshot 2: Vier ideeën en onze keuze**
 
-Volgt nog
+[![Dia met onze vier ideeën, creatieve techniek, fanwaarde en keuze](lu3-ideeen.jpg)](lu3-ideeen.jpg)
 
 Dit is de Ideate-fase. Met het SCAMPER-model en brainstormen, ook met AI, bedachten we vier ideeën en per idee keken we welke fanwaarde het raakt. We kozen het Hockey5s Friends Tournament, omdat het gezelligheid, vrijheid en plezier alle drie raakt.
 
@@ -233,7 +233,7 @@ Dit is de Ideate-fase. Met het SCAMPER-model en brainstormen, ook met AI, bedach
 
 **Screenshot 3: Prototype vóór en na de focusdiscussie**
 
-Volgt nog
+[![Dia met ons prototype vóór en na de focusdiscussie](lu3-voor-na.jpg)](lu3-voor-na.jpg)
 
 Hier zie je hoe ons storyboard veranderde na de test. De Instagram-post en de uitleg werden concreter (datum, locatie, prijs en wat je krijgt) en we voegden een terugkom-bonus toe. Zo laat ik zien hoe testfeedback het concept beter maakte.
 
