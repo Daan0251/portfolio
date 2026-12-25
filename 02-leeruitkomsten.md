@@ -188,7 +188,7 @@ Aangepast/Geleerd
 : Na de focusdiscussie maakten we de promotie concreter (datum, locatie, prijs en wat je krijgt) en voegden we een beloning toe voor terugkomen, omdat deelnemers aangaven pas mee te doen of het door te sturen als alle informatie er al staat. Ik heb geleerd dat een idee pas echt beter wordt als je het test bij de doelgroep.
 
 Mijn aandeel
-: Ik maakte het draaiboek voor de focusdiscussie, vond 4 respondenten en leidde de focusdiscussie: ik deed de introductie, de beginvragen en de afronding. Ook maakte ik een groot deel van de slides in ons document. De slides van mijn groepsgenoten las ik door, controleerde ik en gaf ik feedback op.
+: Ik maakte het draaiboek voor de focusdiscussie, vond 4 respondenten en leidde de focusdiscussie: ik deed de introductie en de afronding, en Jesper stelde daarna de beginvragen. Ook maakte ik een groot deel van de slides in ons document. De slides van mijn groepsgenoten las ik door, controleerde ik en gaf ik feedback op.
 
 ##### Deze CE-skills hebben mij geholpen bij LU3, omdat:
 
