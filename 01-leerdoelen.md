@@ -145,7 +145,10 @@ Mijn doel is nog niet helemaal behaald. Mijn zenuwachtigheid zit niet meer in he
 
 ##### Kennis ophalen
 
-Volgt nog
+Dit blok bouwde ik verder op wat ik in blok 1 leerde uit de video van Expert Academy en de online bronnen over spreekangst: open met iets onverwachts en bepaal eerst wat je publiek moet onthouden. Daarnaast haalde ik kennis uit de praktijk:
+
+- **Van een klasgenoot.** Vorig blok zag ik dat Samuel zijn standpunten sterk introduceerde met een voorbeeld. Dat heb ik bewust onthouden om zelf te gebruiken.
+- **Uit feedback.** Na de BMC-presentatie hoorde ik van Robert dat ik duidelijk te horen was. Daardoor wist ik dat mijn stem niet meer het probleem is en dat ik me op mijn lichaamstaal moet richten.
 
 ##### Uitproberen
 
@@ -153,14 +156,44 @@ In de les Fanbase (Case Velocity Racing) heb ik samen met Wassim ons idee mondel
 
 ##### Bewijs verzamelen
 
-Volgt nog
+Dit blok verzamelde ik feedback op verschillende momenten waarop ik voor een groep sprak:
+
+- **Debat (kick-off week):** mondelinge feedback van Robert.
+- **BMC-presentatie (sprint 1):** mondelinge feedback van Robert.
+- **Les geven met Mees (26 november):** feedbackmails van medestudenten.
+- **Pitch Velocity Racing met Wassim (sprint 2):** mondelinge feedback van Robert.
+- **Engelse pitch:** de feedback heb ik nog niet binnen.
 
 ##### Evalueren
 
-Mijn eerste presentatie van het blok ging bij mij aardig goed. We moesten namelijk de BMC presenteren en als feedback kreeg ik persoonlijk dat ik duidelijk te horen was en …
+In de kick-off week begon ik het blok met een debat. Ik opende mijn standpunt met een voorbeeld, zoals ik dat vorig blok bij Samuel had gezien. Robert gaf aan dat ik het debat heel sterk opende. Wat ik van een ander had geleerd, werkte dus ook bij mij.
+
+Mijn eerste presentatie van het blok was de BMC. Die ging bij mij aardig goed. Als feedback kreeg ik persoonlijk dat ik duidelijk te horen was. Daaruit haalde ik dat mijn stem niet meer het probleem is. Mijn zenuwen zitten nu vooral in mijn lichaamstaal, dus daar ging ik op letten.
+
+Op 26 november gaf ik samen met Mees 25 minuten les aan de klas. Ik legde uit wat de bedoeling en het leerdoel was. Justin schreef dat we allebei duidelijk uitlegden wat het idee inhield en dat hij het verhaal van begin tot eind goed kon volgen. Ole vond dat het ons lukte om de klas te betrekken. De tip van Wassim was dat het soms zo gezellig werd dat de orde wegviel. Daarom spreek ik een volgende keer vooraf duidelijke regels en een stilteteken af.
+
+Bij de pitch over Velocity Racing met Wassim opende ik met een vraag en lette ik bewust op mijn lichaamstaal. Robert vond de pitch erg sterk en zei dat we sterk binnenkwamen met die vraag. We pitchten wel zittend, waardoor ik minder snel zenuwachtig werd in bijvoorbeeld mijn benen.
+
+Voor mijn Engelse pitch kreeg ik deze feedback:
+
+Volgt nog
+
+Als ik terugkijk, zie ik dat mijn opening dit blok mijn sterkste punt is geworden. Ik open bewust met een voorbeeld of een vraag, en twee keer kreeg ik van Robert terug dat dit sterk was. Ook ben ik duidelijk te horen en te volgen. Mijn doel is nog niet helemaal behaald, want ik wil nog laten zien dat ik ook staand rustig overkom. Daar ga ik mee verder.
 
 #### Bewijzen
 
-Volgt nog
+Mijn standpunten voor het debat:
+
+<div class="bewijs-klein" markdown="1">
+[![Mijn opgeschreven standpunten voor het debat](ld-debat-standpunten.jpg)](ld-debat-standpunten.jpg)
+</div>
+
+Feedbackmail van Justin op de les met Mees:
+
+[![Feedbackmail van Justin op de les met Mees](ld-les-justin.jpg)](ld-les-justin.jpg)
+
+Feedbackmail van Seb op de les met Mees:
+
+[![Feedbackmail van Seb op de les met Mees](ld-les-seb.jpg)](ld-les-seb.jpg)
 
 </div>
