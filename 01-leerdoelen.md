@@ -85,7 +85,34 @@ Daarnaast laten mijn bewijzenmap (B1 tot en met B68) en deze website zelf zien w
 
 #### Evalueren
 
-Volgt nog
+Eerlijk gezegd heb ik de drie vergelijkingen met en zonder AI niet gedaan. Toch gebruik ik AI nu veel efficiënter dan aan het begin van het blok, en ik snap beter hoe het werkt. Eerst gebruikte ik het alleen om tekst te maken of snel informatie op te zoeken. Na de video's van Iman Gadzhi en Chase AI geef ik AI eerst een duidelijk doel en mijn eigen materiaal, en controleer ik daarna zelf het resultaat. Ook gebruik ik het nu op meer manieren, bijvoorbeeld in mijn Chrome-extensie.
+
+Dat zie je terug in mijn werk:
+
+- **Leren:** ik liet samenvattingen maken van de kennisbites. Zo had ik de belangrijkste theorie per sprint op één plek en hoefde ik niet alles opnieuw door te nemen.
+- **Onderzoek:** het transcript van de focusdiscussie maakte ik met Local Whisper. Ik hoefde de opname niet zelf uit te typen en kon meteen met de antwoorden aan de slag.
+- **Vision (Engels):** ik schreef twee versies zelf en liet Claude de tweede controleren. Claude stelde een verdienmodel voor, maakte de bronnenlijst compleet en wees me op een zwakke bron, met een sterkere als alternatief. Omdat ik eerst zelf schreef, bleef het mijn verhaal, en AI vond wat ik zelf over het hoofd had gezien.
+- **Poster:** AI maakte in mijn browser een opzet in PosterMyWall. Daardoor begon ik niet met een leeg vel en kon ik mijn tijd steken in de keuzes die de poster eigen maken: de KNHB-kleuren, het logo en echte foto's.
+- **Portfolio:** Claude zette in ongeveer een kwartier 65 bewijzen in een geordende map. Ik bepaalde wat erin moest en hoe de bestanden heten.
+
+**Website: bouwen met AI.** Na de eerste versie bleef ik de site samen met Claude verbeteren. Ik bekeek de site zelf en gaf aan wat er beter moest. Claude paste het aan, en pas als ik akkoord gaf, ging het live. Een paar voorbeelden:
+
+- Ik zag dat er soms "kennisclip" stond, terwijl wij op school "kennisbite" zeggen. Claude zocht alle plekken op en verbeterde ze.
+- Ik wilde de leeruitkomsten overzichtelijker, met de uitleg links en de bewijzen rechts. Toen ik dat op mijn laptop nog niet zag, heb ik dat gemeld en is het opgelost.
+- Namen en gezichten van mensen in mijn bewijzen zijn onleesbaar gemaakt, zodat hun privacy beschermd blijft.
+
+Zonder AI had ik geen eigen website kunnen bouwen, omdat ik niet kan programmeren. Ik heb geleerd dat ik niet zelf hoef te kunnen bouwen, zolang ik duidelijk kan uitleggen wat ik wil en het resultaat goed controleer.
+
+Mijn belangrijkste les is dat AI me sneller een begin geeft, maar dat ik zelf de keuzes maak die mijn werk goed en eigen maken. Uit de feedback van mijn team bleek dat onze AI-verantwoording beter moest. Volgend blok houd ik daarom per product bij wat ik AI vroeg en wat ik zelf veranderde, zodat ik de drie vergelijkingen echt kan laten zien.
+
+**Wat dit me in de toekomst oplevert.** Later wil ik werken waar sport en marketing samenkomen. In dat werk moet je snel ideeën bedenken, uitwerken en presenteren voor organisaties zoals de KNHB. Als ik AI goed inzet, heb ik sneller een eerste versie en houd ik meer tijd over voor wat echt het verschil maakt: mijn eigen ideeën en keuzes. Dat neem ik mee naar mijn stage en de volgende blokken.
+
+De poster: links de eerste opzet die AI maakte, rechts de versie die ik zelf heb aangepast (B37).
+
+<div class="bewijs-klein" markdown="1">
+[![Eerste versie van de poster, gemaakt door AI](ce-poster-eerste-versie.jpg)](ce-poster-eerste-versie.jpg)
+[![Mijn aangepaste poster National University Hockey Cup (B37)](ce-poster-b37.jpg)](ce-poster-b37.jpg)
+</div>
 
 </div>
 
