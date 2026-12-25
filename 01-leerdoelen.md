@@ -172,14 +172,14 @@ Mijn doel is nog niet helemaal behaald. Mijn zenuwachtigheid zit niet meer in he
 
 ##### Kennis ophalen
 
-Dit blok bouwde ik verder op wat ik in blok 1 leerde uit de video van Expert Academy en de online bronnen over spreekangst: open met iets onverwachts en bepaal eerst wat je publiek moet onthouden. Daarnaast haalde ik kennis uit de praktijk:
+Ik wilde dit blok minstens 3 YouTube-video's over presenteren bekijken. Dat heb ik niet gedaan. In plaats daarvan ben ik verder gaan oefenen met de feedback uit blok 1: rustiger staan en bewuster gebaren maken. Ook gebruikte ik weer wat ik toen leerde uit de video van Expert Academy, namelijk openen met iets onverwachts. Verder leerde ik dit blok vooral uit de praktijk:
 
 - **Van een klasgenoot.** Vorig blok zag ik dat Samuel zijn standpunten sterk introduceerde met een voorbeeld. Dat heb ik bewust onthouden om zelf te gebruiken.
 - **Uit feedback.** Na de BMC-presentatie hoorde ik van Robert dat ik duidelijk te horen was. Daardoor wist ik dat mijn stem niet meer het probleem is en dat ik me op mijn lichaamstaal moet richten.
 
 ##### Uitproberen
 
-In de les Fanbase (Case Velocity Racing) heb ik samen met Wassim ons idee mondeling gepitcht. Dit is een eerste stap voor mijn doel om overtuigender en zelfverzekerder te presenteren. Ik opende met een vraag en een korte inleiding, een techniek die ik vorig blok ook al gebruikte bij mijn Engelse pitch. Daarna pitchte ik de laatste 2 stappen van de customer journey. Ik heb op mijn lichaamstaal gelet door mijn verhaal ook non-verbaal duidelijker te maken. Robert gaf aan dat onze pitch erg sterk was en dat we sterk binnenkwamen met een vraag. We pitchten zittend, dus ik kon minder bewegen en werd minder snel zenuwachtig in bijvoorbeeld mijn benen. Staand pitchen moet ik daarom nog laten zien.
+In de les Fanbase (Case Velocity Racing) heb ik samen met Wassim ons idee mondeling gepitcht. Dit is een eerste stap voor mijn doel om overtuigender en zelfverzekerder te presenteren. Ik opende met een vraag en een korte inleiding, een techniek die ik vorig blok ook al gebruikte bij mijn Engelse pitch. Daarna pitchte ik de laatste 2 stappen van de customer journey. Ik heb op mijn lichaamstaal gelet door mijn verhaal ook non-verbaal duidelijker te maken. Robert gaf aan dat onze pitch erg sterk was en dat we sterk binnenkwamen met een vraag. We pitchten zittend, dus ik kon minder bewegen en werd minder snel zenuwachtig in bijvoorbeeld mijn benen. Staand presenteren oefende ik bij de les die ik op 26 november met Mees aan de klas gaf.
 
 ##### Bewijs verzamelen
 
@@ -189,7 +189,7 @@ Dit blok verzamelde ik feedback op verschillende momenten waarop ik voor een gro
 - **BMC-presentatie (sprint 1):** mondelinge feedback van Robert.
 - **Les geven met Mees (26 november):** feedbackmails van medestudenten.
 - **Pitch Velocity Racing met Wassim (sprint 2):** mondelinge feedback van Robert.
-- **Engelse pitch:** de feedback heb ik nog niet binnen.
+- **Engelse pitch over de National University Hockey Cup:** in de les hoorde ik al dat het goed ging. De uitgebreide feedback heb ik nog niet binnen.
 
 ##### Evalueren
 
@@ -197,15 +197,15 @@ In de kick-off week begon ik het blok met een debat. Ik opende mijn standpunt me
 
 Mijn eerste presentatie van het blok was de BMC. Die ging bij mij aardig goed. Als feedback kreeg ik persoonlijk dat ik duidelijk te horen was. Daaruit haalde ik dat mijn stem niet meer het probleem is. Mijn zenuwen zitten nu vooral in mijn lichaamstaal, dus daar ging ik op letten.
 
-Op 26 november gaf ik samen met Mees 25 minuten les aan de klas. Ik legde uit wat de bedoeling en het leerdoel was. Justin schreef dat we allebei duidelijk uitlegden wat het idee inhield en dat hij het verhaal van begin tot eind goed kon volgen. Ole vond dat het ons lukte om de klas te betrekken. De tip van Wassim was dat het soms zo gezellig werd dat de orde wegviel. Daarom spreek ik een volgende keer vooraf duidelijke regels en een stilteteken af.
+Op 26 november gaf ik samen met Mees 25 minuten les aan de klas. Ik legde uit wat de bedoeling en het leerdoel was. Ik stond voor de klas en dat ging heel natuurlijk en goed. In blok 1 waren mijn zenuwen juist nog zichtbaar in mijn lichaamstaal. Daniël schreef dat we erg enthousiast waren en goed afwisselden. Justin schreef dat we allebei duidelijk uitlegden wat het idee inhield en dat hij het verhaal van begin tot eind goed kon volgen. Ole vond dat het ons lukte om de klas te betrekken. De tip van Wassim was dat het soms zo gezellig werd dat de orde wegviel. Daarom spreek ik een volgende keer vooraf duidelijke regels en een stilteteken af.
 
 Bij de pitch over Velocity Racing met Wassim opende ik met een vraag en lette ik bewust op mijn lichaamstaal. Robert vond de pitch erg sterk en zei dat we sterk binnenkwamen met die vraag. We pitchten wel zittend, waardoor ik minder snel zenuwachtig werd in bijvoorbeeld mijn benen.
 
-Voor mijn Engelse pitch kreeg ik deze feedback:
+Mijn Engelse pitch ging over de National University Hockey Cup. In de les kreeg ik al de feedback dat het goed ging. De uitgebreide feedback:
 
 Volgt nog
 
-Als ik terugkijk, zie ik dat mijn opening dit blok mijn sterkste punt is geworden. Ik open bewust met een voorbeeld of een vraag, en twee keer kreeg ik van Robert terug dat dit sterk was. Ook ben ik duidelijk te horen en te volgen. Mijn doel is nog niet helemaal behaald, want ik wil nog laten zien dat ik ook staand rustig overkom. Daar ga ik mee verder.
+Als ik terugkijk, zie ik dat mijn opening dit blok mijn sterkste punt is geworden. Ik open bewust met een voorbeeld of een vraag, en twee keer kreeg ik van Robert terug dat dit sterk was. Ook ben ik duidelijk te horen en te volgen. Bij de les met Mees merkte ik dat staand presenteren nu natuurlijk voelt. Dat is een groot verschil met blok 1. Mijn volgende stap is dat anderen dat ook zien. In de feedback van dit blok staat namelijk nog niets over mijn houding, dus daar vraag ik bij mijn volgende presentatie gericht feedback op.
 
 #### Bewijzen
 
@@ -218,6 +218,10 @@ Mijn standpunten voor het debat:
 Feedbackmail van Justin op de les met Mees:
 
 [![Feedbackmail van Justin op de les met Mees](ld-les-justin.jpg)](ld-les-justin.jpg)
+
+Feedbackmail van Daniël op de les met Mees:
+
+[![Feedbackmail van Daniël op de les met Mees](ld-les-daniel.jpg)](ld-les-daniel.jpg)
 
 Feedbackmail van Seb op de les met Mees:
 
