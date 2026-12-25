@@ -14,6 +14,11 @@ Effect op product of samenwerking
 Bewijs
 : Feedbackmails van Daniël, Ole, Justin, Seb en Wassim en ons document Les geven feedback.
 
+  <div class="bewijs-raster">
+  <figure><a href="ce-les-ole.jpg"><img src="ce-les-ole.jpg" alt="Feedbackmail van Ole op de les met Mees"></a><figcaption>Feedback van Ole</figcaption></figure>
+  <figure><a href="ce-les-wassim.jpg"><img src="ce-les-wassim.jpg" alt="Feedbackmail van Wassim op de les met Mees"></a><figcaption>Feedback van Wassim</figcaption></figure>
+  </div>
+
 </div>
 
 <div class="skill" markdown="1">
@@ -29,20 +34,28 @@ Effect op product of samenwerking
 Bewijs
 : Presentatie slide, Pitch
 
+  <div class="bewijs-raster">
+  <figure><a href="ce-smartgym.jpg"><img src="ce-smartgym.jpg" alt="Slide van onze pitch SmartGym AI"></a><figcaption>Slide SmartGym AI</figcaption></figure>
+  </div>
+
 </div>
 
 <div class="skill" markdown="1">
 
-#### Volgt nog
+#### Engelse opdracht: vision National University Hockey Cup
 
 Welk gedrag heb ik ingezet?
-: Volgt nog
+: Voor Engels moest ik een vision schrijven over hoe de KNHB meer fans kan bereiken. Ik keek eerst waarom hockeyers stoppen en wat de kansen zijn. Uit onderzoek van de KNHB bleek dat 46% van de oud-hockeyers flexibele vormen aantrekkelijk vindt. Dat combineerde ik met iets heel anders: de AI-camera’s die bij hockeyclubs komen. Zo kwam ik op de National University Hockey Cup, een jaarlijks Hockey5s-toernooi voor studenten met regionale rondes, provinciale finales en één landelijke finale.
 
 Effect op product of samenwerking
-: Volgt nog
+: Mijn docent noemde het een creatieve en goed opgebouwde vision, die direct inspeelt op jongeren die stoppen met hockey. De opzet van het toernooi vond mijn docent duidelijk en aantrekkelijk. Mijn verdienmodel was nog niet genoeg uitgewerkt. Daar leer ik van dat een creatief idee pas sterk is als je ook laat zien hoe het geld oplevert.
 
 Bewijs
-: Volgt nog
+: De feedback op mijn vision
+
+  <div class="bewijs-raster">
+  <figure><a href="ce-vision-feedback.jpg"><img src="ce-vision-feedback.jpg" alt="Engelse feedback van mijn docent op de vision National University Hockey Cup"></a><figcaption>Feedback op mijn vision</figcaption></figure>
+  </div>
 
 </div>
 
@@ -62,6 +75,10 @@ Effect op product of samenwerking
 Bewijs
 : Feedback van Robert (kick-off week) en mijn observatie van Samuel vorig blok
 
+  <div class="bewijs-raster">
+  <figure><a href="ld-debat-standpunten.jpg"><img src="ld-debat-standpunten.jpg" alt="Mijn opgeschreven standpunten voor het debat"></a><figcaption>Mijn standpunten voor het debat</figcaption></figure>
+  </div>
+
 </div>
 
 <div class="skill" markdown="1">
@@ -76,6 +93,11 @@ Effect op product of samenwerking
 
 Bewijs
 : Foto’s aanwezigheid
+
+  <div class="bewijs-raster">
+  <figure><a href="ce-info-selfie.jpg"><img style="object-position: 50% 72%" src="ce-info-selfie.jpg" alt="Ik bij de informatiemiddag, gezichten van anderen onherkenbaar gemaakt"></a><figcaption>Ik bij de informatiemiddag</figcaption></figure>
+  <figure><a href="ce-info-scherm.jpg"><img src="ce-info-scherm.jpg" alt="Scherm met informatie over minoren en de inschrijfperiode"></a><figcaption>Uitleg over minoren</figcaption></figure>
+  </div>
 
 </div>
 
@@ -115,35 +137,48 @@ Effect op product of samenwerking
 Bewijs
 : Feedback van Robert tijdens het debat in de kick-off week
 
-</div>
-
-<div class="skill" markdown="1">
-
-#### Volgt nog
-
-Welk gedrag heb ik ingezet?
-: Volgt nog
-
-Effect op product of samenwerking
-: Volgt nog
-
-Bewijs
-: Volgt nog
+  <div class="bewijs-raster">
+  <figure><a href="ld-debat-standpunten.jpg"><img src="ld-debat-standpunten.jpg" alt="Mijn opgeschreven standpunten voor het debat"></a><figcaption>Mijn standpunten voor het debat</figcaption></figure>
+  </div>
 
 </div>
 
 <div class="skill" markdown="1">
 
-#### Volgt nog
+#### Focusdiscussie over ons HOCKEY5s-prototype (7 december)
 
 Welk gedrag heb ik ingezet?
-: Volgt nog
+: Ik opende de focusdiscussie met 8 jongeren. Ik heette iedereen welkom, stelde het team voor en legde uit waarom we dit gesprek hielden. Tijdens het gesprek luisterde ik actief en vroeg ik of anderen het ergens mee eens waren. Als team herhaalden we antwoorden in onze eigen woorden, om te checken of we het goed begrepen. Bij kritiek bleven we neutraal.
 
 Effect op product of samenwerking
-: Volgt nog
+: Het gesprek was open en de deelnemers durfden kritisch te zijn. Daardoor kregen we ideeën waar we iets mee konden, zoals een beloning als je terugkomt en de datum en locatie meteen in de Instagram-post. Lastig vond ik om de deelnemers met elkaar te laten discussiëren. Een volgende keer vertel ik al in mijn introductie dat dat de bedoeling is.
 
 Bewijs
-: Volgt nog
+: Het stuk over communicatie uit mijn persoonlijke reflectie
+
+  <div class="bewijs-raster">
+  <figure><a href="ce-focus-communicatie.jpg"><img src="ce-focus-communicatie.jpg" alt="Stuk uit mijn reflectie over hoe ik met de groep en de deelnemers communiceerde"></a><figcaption>Uit mijn reflectie</figcaption></figure>
+  </div>
+
+</div>
+
+<div class="skill" markdown="1">
+
+#### Engelse opdracht: poster National University Hockey Cup
+
+Welk gedrag heb ik ingezet?
+: Voor de tweede Engelse opdracht maakte ik van mijn vision een poster die ook zonder uitleg te begrijpen moest zijn. AI maakte een eerste opzet en die paste ik zelf aan met de kleuren en het logo van de KNHB en echte foto’s. Op de poster staan korte steekwoorden in plaats van hele zinnen, en je leest stap voor stap van het probleem naar het idee en de opzet van het toernooi.
+
+Effect op product of samenwerking
+: Mijn docent vond de balans tussen beeld en korte tekst goed en zei dat de poster ook van twee meter afstand makkelijk te lezen is. De bovenste drie foto’s waren zonder uitleg nog niet duidelijk genoeg. Ik leer daarvan dat een beeld niet vanzelf voor iedereen hetzelfde vertelt, dus daar zet ik volgende keer een korte uitleg bij.
+
+Bewijs
+: Mijn poster en de feedback erop
+
+  <div class="bewijs-raster">
+  <figure><a href="ce-poster-b37.jpg"><img src="ce-poster-b37.jpg" alt="Mijn poster National University Hockey Cup"></a><figcaption>Mijn poster</figcaption></figure>
+  <figure><a href="ce-poster-feedback.jpg"><img src="ce-poster-feedback.jpg" alt="Engelse feedback van mijn docent op de poster"></a><figcaption>Feedback op mijn poster</figcaption></figure>
+  </div>
 
 </div>
 
@@ -163,6 +198,12 @@ Effect op product of samenwerking
 Bewijs
 : Feedback van Daniël, Justin en Seb en ons document Les geven feedback, waarin de voorbereiding en terugblik staan.
 
+  <div class="bewijs-raster">
+  <figure><a href="ld-les-daniel.jpg"><img src="ld-les-daniel.jpg" alt="Feedbackmail van Daniël op de les met Mees"></a><figcaption>Feedback van Daniël</figcaption></figure>
+  <figure><a href="ld-les-justin.jpg"><img src="ld-les-justin.jpg" alt="Feedbackmail van Justin op de les met Mees"></a><figcaption>Feedback van Justin</figcaption></figure>
+  <figure><a href="ld-les-seb.jpg"><img src="ld-les-seb.jpg" alt="Feedbackmail van Seb op de les met Mees"></a><figcaption>Feedback van Seb</figcaption></figure>
+  </div>
+
 </div>
 
 <div class="skill" markdown="1">
@@ -178,6 +219,10 @@ Effect op product of samenwerking
 Bewijs
 : Het document met de verzamelde vragen en de mail aan mijn docent. En mailtjes met ontvangen vragen.
 
+  <div class="bewijs-raster">
+  <figure><a href="ce-qa-vragen.jpg"><img src="ce-qa-vragen.jpg" alt="Eerste pagina van het document met alle vragen voor de KNHB"></a><figcaption>Document met alle vragen</figcaption></figure>
+  </div>
+
 </div>
 
 <div class="skill" markdown="1">
@@ -192,5 +237,10 @@ Effect op product of samenwerking
 
 Bewijs
 : De werkbladen met onze beide namen, mijn notities en de feedback van Robert.
+
+  <div class="bewijs-raster">
+  <figure><a href="lu4-canvas-fanvaluemap.jpg"><img src="lu4-canvas-fanvaluemap.jpg" alt="Ingevuld 5W Canvas en Fan Value Map van Wassim en Daan"></a><figcaption>5W Canvas en Fan Value Map</figcaption></figure>
+  <figure><a href="lu4-fanjourney.jpg"><img src="lu4-fanjourney.jpg" alt="Ingevuld werkblad Digital Fan Journey en Fan Tech Stack"></a><figcaption>Digital Fan Journey</figcaption></figure>
+  </div>
 
 </div>
