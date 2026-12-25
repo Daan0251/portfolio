@@ -129,6 +129,13 @@ dd.volgt { font-style: italic; }
 .bewijs-klein img { border: 1px solid var(--lijn); border-radius: .4rem; }
 .bewijs-klein p { display: contents; }
 
+/* CE-skills: bewijzen klein naast elkaar, klikbaar naar groot */
+.bewijs-raster { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin-top: .75rem; }
+.bewijs-raster figure { margin: 0; }
+.bewijs-raster a { display: block; }
+.bewijs-raster img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: left top; background: #fff; border: 1px solid var(--lijn); border-radius: .4rem; }
+.bewijs-raster figcaption { margin-top: .3rem; font-size: .8rem; line-height: 1.35; }
+
 /* Terugblik */
 .blok { background: var(--ijs); color: var(--indigo); border-radius: 1.5rem; padding: 1.5rem 1.75rem .75rem; margin-bottom: 1.5rem; }
 .blok h3 { margin: 0 0 .5rem !important; font-size: 1.5rem !important; }
